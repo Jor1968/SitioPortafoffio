@@ -32,6 +32,6 @@ function show_image(src, width, height,alt) {
 
 
 function georgeMichael(){
-var audio = new Audio("../Audio/CarelessWhisper.ogg");
+var audio = new Audio("https://jor1968.github.io/SitioPortafoffio/Audio/CarelessWhisper.ogg");
 audio.play();
 }
