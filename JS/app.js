@@ -32,7 +32,7 @@ function show_image(src, width, height,alt) {
 
 
 function georgeMichael(){
-    alert("CARELESSS WHIIISPER!");
+/*    alert("CARELESSS WHIIISPER!");*/
 var audio = new Audio("Audio/CarelessWhisper.ogg");
 audio.play();
 }
