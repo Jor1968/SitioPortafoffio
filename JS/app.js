@@ -33,8 +33,6 @@ function show_image(src, width, height,alt) {
 
 function georgeMichael(){
     alert("CARELESSS WHIIISPER!");
-const URLjavascript = document.currentScript.src
-const nuevaURL = new URL("../Audio/CarelessWhisper.ogg", URLjavascript).href;
-var audio = new Audio(nuevaURL);
+var audio = new Audio("Audio/CarelessWhisper.ogg");
 audio.play();
 }
