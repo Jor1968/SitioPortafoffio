@@ -21,6 +21,19 @@ header{
 .negro{
   background-color: rgb(0, 0, 0);
 }
+.textoDistinto{
+  background-color: rgba(209, 199, 170, 0.849);
+}
+.textoBlanco{
+  color: rgba(255, 255, 255, 1);
+}
+.textoNegro{
+  color: rgb(2, 0, 0);
+  background-color: rgb(255, 235, 253);
+}
+.cartaTransparente{
+  background-color: rgba(255, 255, 255, 0.452);
+}
 
 .enfasisGrande{
   background-color: rgba(0, 0, 0, 0.527);
